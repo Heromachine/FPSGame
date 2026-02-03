@@ -1,0 +1,140 @@
+{
+  "enemies": [
+    {
+      "id": "goblin",
+      "name": "Goblin",
+      "species": "goblin",
+      "level": 1,
+      "health": 30,
+      "stamina": 50,
+      "mana": 0,
+      "scale": 0.8,
+      "walkSpeed": 2,
+      "runSpeed": 5,
+      "dodgeSpeed": 8,
+      "equipment": {
+        "weapon": null,
+        "shield": null
+      }
+    },
+    {
+      "id": "goblin_warrior",
+      "name": "Goblin Warrior",
+      "species": "goblin",
+      "level": 3,
+      "health": 50,
+      "stamina": 60,
+      "mana": 0,
+      "scale": 0.9,
+      "walkSpeed": 2,
+      "runSpeed": 5,
+      "dodgeSpeed": 7,
+      "equipment": {
+        "weapon": "rusty_sword",
+        "shield": "wooden_shield"
+      }
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton",
+      "species": "undead",
+      "level": 2,
+      "health": 40,
+      "stamina": 100,
+      "mana": 0,
+      "scale": 1.0,
+      "walkSpeed": 1.5,
+      "runSpeed": 4,
+      "dodgeSpeed": 6,
+      "equipment": {
+        "weapon": "bone_club",
+        "shield": null
+      }
+    },
+    {
+      "id": "skeleton_archer",
+      "name": "Skeleton Archer",
+      "species": "undead",
+      "level": 3,
+      "health": 35,
+      "stamina": 80,
+      "mana": 0,
+      "scale": 1.0,
+      "walkSpeed": 1.5,
+      "runSpeed": 4,
+      "dodgeSpeed": 5,
+      "equipment": {
+        "weapon": "shortbow",
+        "shield": null
+      }
+    },
+    {
+      "id": "orc",
+      "name": "Orc",
+      "species": "orc",
+      "level": 5,
+      "health": 100,
+      "stamina": 80,
+      "mana": 0,
+      "scale": 1.3,
+      "walkSpeed": 2,
+      "runSpeed": 6,
+      "dodgeSpeed": 5,
+      "equipment": {
+        "weapon": "iron_axe",
+        "shield": "iron_shield"
+      }
+    },
+    {
+      "id": "dark_mage",
+      "name": "Dark Mage",
+      "species": "human",
+      "level": 6,
+      "health": 60,
+      "stamina": 40,
+      "mana": 100,
+      "scale": 1.0,
+      "walkSpeed": 2,
+      "runSpeed": 4,
+      "dodgeSpeed": 6,
+      "equipment": {
+        "weapon": "staff",
+        "shield": null
+      }
+    },
+    {
+      "id": "troll",
+      "name": "Troll",
+      "species": "troll",
+      "level": 8,
+      "health": 200,
+      "stamina": 60,
+      "mana": 0,
+      "scale": 2.0,
+      "walkSpeed": 1.5,
+      "runSpeed": 4,
+      "dodgeSpeed": 3,
+      "equipment": {
+        "weapon": "tree_trunk",
+        "shield": null
+      }
+    },
+    {
+      "id": "wolf",
+      "name": "Wolf",
+      "species": "beast",
+      "level": 2,
+      "health": 45,
+      "stamina": 90,
+      "mana": 0,
+      "scale": 0.9,
+      "walkSpeed": 3,
+      "runSpeed": 8,
+      "dodgeSpeed": 10,
+      "equipment": {
+        "weapon": null,
+        "shield": null
+      }
+    }
+  ]
+}

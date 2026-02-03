@@ -1,0 +1,5 @@
+{
+  "renderDistance": 500,
+  "useHorizonCulling": true,
+  "horizonCullingMultiplier": 1.0
+}

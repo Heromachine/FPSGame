@@ -1,0 +1,20 @@
+{
+  "height": 1.8,
+  "moveSpeed": 5,
+  "sprintSpeed": 10,
+  "crouchSpeed": 2.5,
+  "crouchHeight": 0.9,
+  "mouseSensitivity": 0.002,
+  "gamepadSensitivity": 0.05,
+  "gamepadDeadzone": 0.15,
+  "invertControllerVertical": false,
+  "jumpForce": 15,
+  "startPosition": {
+    "distance": 52
+  },
+  "camera": {
+    "fov": 75,
+    "near": 0.1,
+    "far": 1000
+  }
+}

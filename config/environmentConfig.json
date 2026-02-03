@@ -1,0 +1,43 @@
+{
+  "sun": {
+    "color": {
+      "r": 1.0,
+      "g": 0.95,
+      "b": 0.8
+    },
+    "intensity": 1.2,
+    "distance": 200
+  },
+  "dayNightCycle": {
+    "enabled": true,
+    "cycleDuration": 300,
+    "startTime": 0.0
+  },
+  "ambient": {
+    "dayColor": {
+      "r": 0.6,
+      "g": 0.6,
+      "b": 0.7
+    },
+    "nightColor": {
+      "r": 0.1,
+      "g": 0.1,
+      "b": 0.2
+    },
+    "dayIntensity": 0.5,
+    "nightIntensity": 0.2
+  },
+  "skyColor": {
+    "day": {
+      "r": 0.53,
+      "g": 0.81,
+      "b": 0.92
+    },
+    "night": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.05
+    }
+  },
+  "showClock": true
+}

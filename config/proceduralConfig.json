@@ -1,0 +1,17 @@
+{
+  "seed": 12345,
+  "enabled": false,
+  "terrain": {
+    "chunkSize": 128,
+    "heightScale": 30,
+    "octaves": 6,
+    "persistence": 0.5,
+    "lacunarity": 2.0,
+    "noiseScale": 0.02
+  },
+  "biomes": {
+    "enabled": false,
+    "waterLevel": 0.3,
+    "snowLevel": 0.75
+  }
+}

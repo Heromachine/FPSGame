@@ -1,0 +1,221 @@
+{
+  "inputs": {
+    "punch": "leftMouse",
+    "kick": "rightMouse",
+    "lockOn": "f",
+    "block": "q"
+  },
+  "basicMoves": [
+    {
+      "id": "punch",
+      "name": "Punch",
+      "input": ["punch"],
+      "damage": 5,
+      "staminaCost": 3,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "hitStun": 0.2,
+      "recovery": 0.3
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "input": ["kick"],
+      "damage": 7,
+      "staminaCost": 5,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "hitStun": 0.3,
+      "recovery": 0.4
+    },
+    {
+      "id": "crouch_punch",
+      "name": "Basic Uppercut",
+      "input": ["crouch", "punch"],
+      "damage": 8,
+      "staminaCost": 6,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "hitStun": 0.4,
+      "recovery": 0.5
+    },
+    {
+      "id": "crouch_kick",
+      "name": "Low Sweep",
+      "input": ["crouch", "kick"],
+      "damage": 6,
+      "staminaCost": 5,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "hitStun": 0.3,
+      "recovery": 0.4,
+      "knockdown": true
+    }
+  ],
+  "combos": [
+    {
+      "id": "triple_punch",
+      "name": "Triple Strike",
+      "input": ["punch", "punch", "punch"],
+      "timing": [0, 0.3, 0.3],
+      "damage": [5, 5, 8],
+      "totalDamage": 18,
+      "staminaCost": 12,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "vulnerableWindows": []
+    },
+    {
+      "id": "punch_kick_combo",
+      "name": "One-Two Kick",
+      "input": ["punch", "punch", "kick"],
+      "timing": [0, 0.3, 0.4],
+      "damage": [5, 5, 10],
+      "totalDamage": 20,
+      "staminaCost": 15,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "vulnerableWindows": []
+    },
+    {
+      "id": "kick_sweep",
+      "name": "High-Low",
+      "input": ["kick", "crouch", "kick"],
+      "timing": [0, 0.4, 0.3],
+      "damage": [7, 0, 8],
+      "totalDamage": 15,
+      "staminaCost": 12,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "knockdown": true,
+      "vulnerableWindows": []
+    }
+  ],
+  "specialMoves": [
+    {
+      "id": "heavy_uppercut",
+      "name": "Heavy Uppercut",
+      "input": ["crouch", "mouseDown", "mouseUp+punch"],
+      "damage": 20,
+      "staminaCost": 15,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "hitStun": 0.6,
+      "recovery": 0.7,
+      "launchesEnemy": true,
+      "vulnerableWindows": []
+    },
+    {
+      "id": "heavy_punch",
+      "name": "Devastating Blow",
+      "input": ["backward", "backward", "hold:backward", "punch"],
+      "damage": 30,
+      "staminaCost": 25,
+      "isCritical": true,
+      "canBeBlocked": true,
+      "canBeInterrupted": true,
+      "hitStun": 0.8,
+      "recovery": 1.0,
+      "vulnerableWindows": [
+        {
+          "afterInput": 2,
+          "duration": 0.5,
+          "description": "During hold backward charge"
+        }
+      ]
+    },
+    {
+      "id": "spinning_kick",
+      "name": "Tornado Kick",
+      "input": ["backward", "forward", "kick"],
+      "damage": 18,
+      "staminaCost": 18,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "hitStun": 0.5,
+      "recovery": 0.6,
+      "vulnerableWindows": []
+    },
+    {
+      "id": "rising_dragon",
+      "name": "Rising Dragon",
+      "input": ["forward", "mouseDown", "forward+punch"],
+      "damage": 25,
+      "staminaCost": 20,
+      "canBeBlocked": false,
+      "canBeInterrupted": false,
+      "hitStun": 0.7,
+      "recovery": 0.9,
+      "launchesEnemy": true,
+      "invincibleFrames": [0.1, 0.3],
+      "vulnerableWindows": [
+        {
+          "afterInput": "end",
+          "duration": 0.4,
+          "description": "Landing recovery"
+        }
+      ]
+    },
+    {
+      "id": "charge_punch",
+      "name": "Charged Fist",
+      "input": ["hold:punch"],
+      "holdDuration": 1.0,
+      "damage": 22,
+      "staminaCost": 18,
+      "isCritical": true,
+      "canBeBlocked": true,
+      "canBeInterrupted": true,
+      "hitStun": 0.6,
+      "recovery": 0.5,
+      "vulnerableWindows": [
+        {
+          "afterInput": 0,
+          "duration": 1.0,
+          "description": "While charging"
+        }
+      ]
+    },
+    {
+      "id": "gut_punch",
+      "name": "Gut Buster",
+      "input": ["forward", "forward", "punch"],
+      "damage": 15,
+      "staminaCost": 12,
+      "canBeBlocked": true,
+      "canBeInterrupted": false,
+      "hitStun": 0.5,
+      "recovery": 0.4,
+      "drainsEnemyStamina": 20,
+      "vulnerableWindows": []
+    }
+  ],
+  "comboBreakers": [
+    {
+      "id": "block_breaker",
+      "name": "Guard Crush",
+      "input": ["forward", "punch+kick"],
+      "damage": 10,
+      "staminaCost": 20,
+      "breaksBlock": true,
+      "canBeBlocked": false,
+      "hitStun": 0.4,
+      "recovery": 0.6
+    },
+    {
+      "id": "counter",
+      "name": "Counter Strike",
+      "input": ["block", "punch"],
+      "timing": "onEnemyAttack",
+      "damage": 15,
+      "staminaCost": 15,
+      "isCritical": true,
+      "canBeBlocked": false,
+      "hitStun": 0.5,
+      "recovery": 0.3
+    }
+  ],
+  "inputBufferWindow": 0.3,
+  "comboTimingWindow": 0.5,
+  "holdThreshold": 0.4
+}
